@@ -27,3 +27,5 @@ python -m http.server 8000
 - 手柄：D-pad 或左摇杆控制方向，A / Start 暂停或开始。
 
 不同手机浏览器和手柄组合对 Gamepad API 的支持存在差异；触控和键盘控制不依赖手柄能力。
+
+...
